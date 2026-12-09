@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T03:28:05.265878+00:00",
+  "generated_at": "2026-12-09T20:15:52.210560+00:00",
   "window_hours": 72,
   "counts": {
     "rbi": null,
     "sebi": null,
     "pib": null,
-    "gst": 0,
+    "gst": null,
     "itd": 2,
     "mca21": 0,
     "nse": null,
